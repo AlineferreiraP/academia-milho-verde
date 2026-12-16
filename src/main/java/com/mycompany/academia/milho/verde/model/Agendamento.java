@@ -7,6 +7,7 @@ package com.mycompany.academia.milho.verde.model; // pacote do Model
 import java.time.DayOfWeek; // dias da semana (para saber o que é dia útil)
 import java.time.LocalDate; // datas sem hora
 import java.time.LocalDateTime; // data e hora juntas
+
 import java.time.temporal.ChronoUnit; // conta dias entre duas datas
 import java.util.ArrayList; // lista que cresce
 import java.util.List; // tipo genérico de lista

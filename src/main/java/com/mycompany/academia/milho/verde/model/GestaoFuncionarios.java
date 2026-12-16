@@ -43,7 +43,7 @@ public class GestaoFuncionarios { // cadastro de colaboradores e administradores
             String email, String senha) { // colaborador novo
         exigirEmailLivre(email, 0); // o e-mail é o login: não pode repetir
         Colaborador colaborador = new Colaborador(funcionarios.gerarId(), nome, endereco, telefone, email, senha); // o construtor valida
-        funcionarios.inserir(colaborador); // guarda
+        funcionarios.inserir(colaborador); // guarda no DAO
         return colaborador; // devolve o colaborador criado
     } // fim de cadastrarColaborador
 

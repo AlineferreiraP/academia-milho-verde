@@ -41,7 +41,7 @@
   "pagamentos": [{
     "valorDevolvido": 75,
     "id": 1,
-    "dataHora": "2026-11-25T18:40:01.909245579",
+    "dataHora": "2026-11-29T15:42:52.782123839",
     "agendamento": 1
   }],
   "aulas": [
@@ -73,7 +73,7 @@
       "quantidade": 1
     }],
     "id": 1,
-    "dataHora": "2026-11-25T18:40"
+    "dataHora": "2026-11-29T15:42"
   }],
   "funcionarios": [
     {
@@ -96,7 +96,7 @@
     }
   ],
   "despesas": [{
-    "data": "2026-11-25",
+    "data": "2026-11-29",
     "categoria": "LIMPEZA",
     "valor": 80,
     "id": 1,
@@ -105,15 +105,15 @@
   "relatorios": [
     {
       "tipo": "LOJINHA",
-      "inicio": "2026-11-25",
+      "inicio": "2026-11-29",
       "vendas": [1],
-      "fim": "2026-11-25"
+      "fim": "2026-11-29"
     },
     {
       "tipo": "DIARIAS_MENSALIDADES",
-      "inicio": "2026-11-25",
+      "inicio": "2026-11-29",
       "vendas": [1],
-      "fim": "2026-11-25"
+      "fim": "2026-11-29"
     }
   ]
 }
